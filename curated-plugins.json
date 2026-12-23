@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "listVersion": 3,
+  "listVersion": 2,
   "plugins": [
     {
       "name": "Joker DLC Enabler",
       "author": "Neato",
       "description": "Enables the Joker & Prey in the Darkness challenge DLCs while the game runs, without patching the game. Works with the Steam, GOG and Epic versions and keeps achievements enabled.",
-      "version": "2.0",
+      "version": "2.1",
       "page": "https://www.nexusmods.com/batmanarkhamasylum/mods/160",
       "files": [
-        { "to": "JokerDLCEnabler.asi", "sha256": "6538479F6231C926FAA7A7D514B536D2DA37EE48055631EE5B5304575B69E299" }
+        { "to": "JokerDLCEnabler.asi", "sha256": "56C8EB4CB2090F21B6B9616781D383CEA314668DC5EACB946C249C5349595616" }
       ],
       "requires": [
         {
@@ -72,12 +72,23 @@
     },
     {
       "name": "Arkham Asylum Cursor Remover",
-      "author": "slopmods",
-      "description": "Hides the mouse cursor automatically while you play with a controller, and shows it again when you use the mouse or keyboard. No configuration needed.",
+      "author": "Neato",
+      "description": "Hides the mouse cursor automatically while a controller is in use, and shows it again when the mouse or keyboard is used. No configuration needed.",
       "version": "1",
       "page": "https://www.nexusmods.com/batmanarkhamasylum/mods/374",
       "files": [
         { "to": "AsylumCursorRemover.asi", "sha256": "DC62CB5BDB25CE8624D93A319633A579454BE65EDABD14561D672C17312387F6" }
+      ]
+    },
+    {
+      "name": "Dynamic Subtitle Scaler",
+      "author": "Neato",
+      "description": "Scales subtitles, loading hints and other menu text to the game's resolution and redraws every letter, so the text stays crisp at any size. Also supports the Japanese, Ukrainian, Polish and Hungarian translations. No configuration needed.",
+      "version": "1",
+      "page": "https://www.nexusmods.com/batmanarkhamasylum/mods/375",
+      "files": [
+        { "to": "DynamicSubtitleScaler.asi", "sha256": "AC12C7D33093E3959147D28CE5DA98692BEB3EFF66B7777181EEB493535F106D" },
+        { "to": "DynamicSubtitleScaler.ini", "sha256": "58E9BCD21A1654AF11058AD41A763B56B2B0451401251E9E501847F1A729DD7A", "keep": true }
       ]
     }
   ]
