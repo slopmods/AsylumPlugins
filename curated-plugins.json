@@ -83,7 +83,7 @@
     {
       "name": "Dynamic Subtitle Scaler",
       "author": "Neato",
-      "description": "Scales subtitles, loading hints and other menu text to the game's resolution and redraws every letter, so the text stays crisp at any size. Also supports the Japanese, Ukrainian, Polish and Hungarian translations. No configuration needed.",
+      "description": "Scales subtitles, loading hints and other menu text to the game's resolution and redraws every letter, so the text stays crisp at any size. No configuration needed.",
       "version": "1",
       "page": "https://www.nexusmods.com/batmanarkhamasylum/mods/375",
       "files": [
